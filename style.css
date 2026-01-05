@@ -1,0 +1,689 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: ;
+
+}
+
+
+/* Header section  */
+header{
+    background-color: transparent;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    padding: 1.5rem 4rem;
+    border-bottom: 1px rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+nav{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 19px 49px;
+    gap: 84px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    position: absolute;
+    /* width: 1194px;
+    height: 80px; */
+    left: 150px;
+    top: 40px;
+}
+.nav-links a{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #262626;
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: #65AEF2;
+}
+.nav-links a.active{
+    color: #65AEF2;
+
+}
+.logo img{
+    width: 100%;
+    height: 42px;
+
+}
+/* Hero section */
+.hero-section{
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    padding-top: 100px;
+    background-image: url('images/Image.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 5rem;
+}
+.hero-content{
+    z-index: 1;
+    padding-top: 0;
+    padding: 12px;
+}
+.hero-content h2{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 77px;
+}
+.slide{
+    padding-top: 40px;
+}
+/* Book a Room section  */
+.bookroom-section{
+    padding-top: 80px;
+}
+.bookroom-content{
+    margin: 0 auto;
+    max-width: 1194px;
+    max-height: 320px;
+    background: #E9F3F6;
+    border-radius: 42px;
+    z-index: 1;
+
+}
+.bookroom-title{
+    text-align: center;
+
+}
+.bookroom-title h2{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 39px;
+    color: #000000;
+    padding-top: 36px;
+    margin-bottom: 10px;
+}
+.bookroom-title p{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 19px;
+    color: #5E5E5E;
+}
+.bookroom-navigation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 67px;
+
+}
+.bookroom-items h3{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 19px;
+    color: #000000;
+    margin-bottom: 16px;
+}
+.nav-btn{
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    gap: 20px;
+    /* max-width: 265px;
+    max-height: 60px; */
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: none;
+}
+.nav-btn img{
+    width: 24px;
+    height: 24px;
+}
+.nav-btn h5{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 19px;
+    color: #1E1E1E;
+}
+.book-titleone{
+    display: flex;
+    gap: 83px;
+    
+}
+.room-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    gap: 50px;
+    width: 433px;
+    height: 72px;
+    background: #FFFFFF;
+    border-radius: 12px;
+}
+.navbtn-two{
+    display: flex;
+    gap: 18px;
+}
+.nav-btn h4{
+    font-size: 16px;
+    color: #1E1E1E;
+}
+.nav-btn span{
+    font-size: 16px;
+    color: #1E1E1E;
+}
+.vector-image{
+    max-width: 24px;
+    max-width: 24px;
+}
+.arrow-image{
+    max-width: 10px;
+    max-height: 10px;
+
+}
+.booknow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 32px;
+    gap: 8px;
+    background: #65AEF2;
+    border-radius: 12px;
+    border: none;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+}
+/* Conferences & Meetings card section */
+.Conferences-section{
+    padding: 120px 0;
+    margin-top: 57px;
+    background: #F3F3F3;
+}
+.Conferences-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.Conferences-card{
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.5s ;
+}
+.Conferences-card :hover{
+    background: none;
+    padding: 0.8rem;
+
+}
+.Conferences-card img{
+    max-width: 400px;
+    max-height: 760px;
+
+}
+.Conferences-card h3{
+   position: absolute;
+   left: 140px;
+   top: 651px;
+   font-family: 'Inter';
+   font-style: normal;
+   font-weight: 700;
+   font-size: 36px;
+   line-height: 44px;
+   color: #FFFFFF;
+   z-index: 1;
+
+}
+.confarence-items{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 40px;
+}
+.confarence-title{
+    position: relative;
+    transition: transform 0.4s;
+    cursor: pointer;
+   
+}
+.confarence-title :hover{
+    padding: 0.4rem;
+
+}
+.confarence-title img{
+    max-width: 400px;
+    max-height: 360px;
+}
+.confarence-title h3{
+    position: absolute;
+    left: 149px;
+    top: 254px;
+    font-size: 32px;
+    color: #FFFFFF;
+    z-index: 1;
+}
+.Conferences-itemstwo{
+    gap: 40px;
+}
+ /* Best month section */
+        
+.month-section{
+    padding-top: 80px;
+    margin: 0 auto;
+    padding: 80px;
+ 
+}
+.month-content h3{
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 39px;
+    color: #65AEF2;
+    margin-bottom: 20px;
+}
+.month-head{
+    display: flex;
+    justify-content: space-between;
+}
+.month-head h2{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 77px;
+    color: #000000;
+    margin-bottom: 40px;
+}
+.month-head h4{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 39px;
+    color: #65AEF2;
+    margin-right: 40px;
+}
+.month-content p{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #1E1E1E;
+    margin-bottom: 80px;
+}
+.bestmonth-card{
+    display: flex;
+    gap: 60px;
+}
+.month-card2{
+    max-width: 400px;
+    max-height: 547px;
+    padding: 20px 20px;
+    margin: 0 auto;
+    gap: 8px;
+    isolation: isolate;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 60px rgba(0, 52, 101, 0.25);
+    border-radius: 42px;
+    transition:  transform 0.3s ;
+   
+    cursor: pointer;
+}
+.month-card2 :hover{
+    background: none;
+    padding: 0.8rem;
+
+}
+.month-card2 img{
+    max-width: 360px;
+    max-height: 280px;
+    margin-bottom: 28px;
+}
+.month-card2 h6{
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 15px;
+    color: #5E5E5E;
+    z-index: 4;
+    margin-bottom: 12px;
+}
+.month-honeymoon{
+    display: flex;
+    justify-content: space-between;
+}
+.month-honeymoon h2{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    color: #1E1E1E;
+}
+.month-icon{
+    display: flex;
+    gap: 8px;
+}
+.month-icon img{
+    max-width: 12px;
+    max-height: 19px;
+}
+.month-icon span{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 19px;
+    color: #1E1E1E;
+}
+.month-card2 p{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+    color: #5E5E5E;
+    margin-bottom: 35px;
+}
+.month-price{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+.month-price span{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 44px;
+    color: #1E1E1E;
+}
+.month-price h5{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #1E1E1E;
+}
+/* footer section */
+footer{
+    padding: 120px 0;
+    background: #1E1E1E;
+}
+.footer-logo{
+    max-width: 156px;
+    height: 82px;
+    z-index: 2px; 
+    margin-left: 150px;
+  
+}
+
+.footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 190px;
+    margin-bottom: 143px;
+}
+.footer-items h2{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 44px;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+    padding-top: 142px;
+}
+.footer-btn{
+    display: flex;
+
+}
+button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 25px 48px;
+    gap: 8px;
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: none;
+}
+button i{
+    font-family: 'Inter';
+    font-style: italic;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    color: #D9D9D9;
+
+}
+.footer-btn a{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    gap: 8px;
+    background: #65AEF2;
+    border-radius: 0px 12px 12px 0px;
+    border: none;
+    font-size: 24px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.footer-list-section{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.footer-list a{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 40px;
+    color: #FFFFFF;
+    text-decoration: none;
+   
+}
+.footer-bottom{
+    max-width: 365px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin:  0 auto;
+    text-align: center;
+    border-top: 1px solid #434343;
+    margin-bottom: 25px;
+}
+.footer-bottom p{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #FFFFFF;
+    padding-top: 25px;
+}
+
+/* Responsive design */
+/* laptop  */
+@media (max-width: 1200px) {
+
+  .nav-links{
+    left: 50px;
+    gap: 40px;
+    padding: 16px 30px;
+  }
+
+  .hero-content h2{
+    font-size: 48px;
+    line-height: 60px;
+  }
+
+  .bookroom-navigation{
+    gap: 30px;
+  }
+
+  .bestmonth-card{
+    gap: 30px;
+  }
+
+  .footer-content{
+    gap: 80px;
+  }
+}
+
+/* Tablet responsive */
+
+@media (max-width: 991px) {
+
+  header{
+    padding: 1rem 2rem;
+  }
+
+  .nav-links{
+    position: static;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .hero-section{
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-content h2{
+    font-size: 40px;
+    line-height: 52px;
+  }
+
+  .bookroom-content{
+    max-height: none;
+    padding-bottom: 40px;
+  }
+
+  .bookroom-navigation{
+    flex-direction: column;
+  }
+
+  .book-titleone{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .room-title{
+    width: 100%;
+    gap: 20px;
+  }
+
+  .Conferences-content{
+    flex-direction: column;
+  }
+
+  .confarence-items{
+    grid-template-columns: 1fr;
+  }
+
+  .bestmonth-card{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-content{
+    flex-direction: column;
+    gap: 60px;
+    text-align: center;
+  }
+
+  .footer-logo{
+    margin-left: 0;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 576px) {
+
+  .nav-links a{
+    font-size: 18px;
+  }
+
+  .hero-content h2{
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .bookroom-title h2{
+    font-size: 24px;
+  }
+
+  .bookroom-title p{
+    font-size: 14px;
+  }
+
+  .nav-btn{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .booknow{
+    font-size: 18px;
+    padding: 12px 24px;
+  }
+
+  .month-section{
+    padding: 40px 20px;
+  }
+
+  .month-head{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .month-head h2{
+    font-size: 36px;
+  }
+
+  .month-content p{
+    font-size: 16px;
+  }
+
+  .month-card2{
+    max-width: 100%;
+  }
+
+  .footer-items h2{
+    font-size: 24px;
+    padding-top: 40px;
+  }
+
+  .footer-btn{
+    flex-direction: column;
+  }
+
+  button,
+  .footer-btn a{
+    width: 100%;
+    justify-content: center;
+    border-radius: 12px;
+  }
+
+  .footer-list-section{
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+
